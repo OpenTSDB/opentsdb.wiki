@@ -1,1 +1,3 @@
-Welcome to the opentsdb wiki!  !
+Coming Soon!
+
+Please watch [[http://opentsdb.net/]] for the latest.
