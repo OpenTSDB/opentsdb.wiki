@@ -15,4 +15,4 @@ Finally, start TSD with:
 
     ./build/tsdb tsd --port=4242 --staticroot=build/staticroot/ --cachedir=/tmp/tsd/
 
-You should now be able to play with OpenTSDB on http://<virtual machine ip>:4242.
+You should now be able to play with OpenTSDB on `http://<virtual machine ip>:4242`.
