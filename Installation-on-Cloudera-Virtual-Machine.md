@@ -2,7 +2,19 @@ This is a quick guide for installing on Clouderas pre-built Hadoop-machines.
 
 First, download and install a Cloudera Demo VM (I fetched a copy of [CDH4](https://ccp.cloudera.com/display/SUPPORT/Cloudera%27s+Hadoop+Demo+VM+for+CDH4).)
 
-Once you got that up and running with networking, enter the following in a terminal:
+Machine setup
+-------------
+
+The machine will need at least 3 GB of RAM in order to compile OpenTSDB while running the Hadoop-stuff. If you kill all things Java before compiling (`sudo pkill java`, then compile and finally reboot to get everything back up), you can get by with 2 GB.
+
+In the likely case you want to send data *to* the machine, you will need to set it up with *Bridged Networking* (rather than *NAT*, which is the default many places).
+
+Once you got the machine booted, you might notice that it is set up with Eastern Standard Time (EST). (I didn't. Twice.) In order to change it to UTC (or whatever else), run the following:
+
+    sudo ln -sf /usr/share/zoneinfo/UTC /etc/localtime
+
+OpenTSDB
+--------
 
     sudo yum install git automake gnuplot
     git clone https://github.com/OpenTSDB/opentsdb.git
