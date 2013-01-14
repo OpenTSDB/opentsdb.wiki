@@ -1,3 +1,6 @@
 Coming Soon!
 
 Please watch [[http://opentsdb.net/]] for the latest.
+
+----------------
+"Howto: Installation on Cloudera Virtual Machine":https://github.com/OpenTSDB/opentsdb/wiki/Installation-on-Cloudera-Virtual-Machine
