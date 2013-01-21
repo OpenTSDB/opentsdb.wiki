@@ -5,7 +5,7 @@ Feel free to add your own company here.  If you can, share some stats about the 
 * [Box](https://www.box.com/)
 * [Bump](https://bu.mp/)
 * [eBay](http://www.ebay.com/)
-* [Gutefrage](http://www.gutefrage.net/)
+* [gutefrage](http://www.gutefrage.net/) - Since April 2011
 * [Klout](http://klout.com/)
 * [InMobi](http://www.inmobi.com/)
 * [One King's Lane](https://www.onekingslane.com/)
