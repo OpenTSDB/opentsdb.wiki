@@ -4,6 +4,7 @@ Feel free to add your own company here.  If you can, share some stats about the 
 * [Betfair](http://www.betfair.com/)
 * [Box](https://www.box.com/)
 * [Bump](https://bu.mp/)
+* [eBay](http://www.ebay.com/)
 * [Gutefrage](http://www.gutefrage.net/)
 * [Klout](http://klout.com/)
 * [InMobi](http://www.inmobi.com/)
