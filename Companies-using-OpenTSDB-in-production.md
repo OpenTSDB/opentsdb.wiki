@@ -9,8 +9,9 @@ Feel free to add your own company here.  If you can, share some stats about the 
 * [dotCloud](https://www.dotcloud.com/)
 * [eBay](http://www.ebay.com/)
 * [gutefrage](http://www.gutefrage.net/) - Since April 2011
-* [Klout](http://klout.com/)
 * [InMobi](http://www.inmobi.com/)
+* [Klout](http://klout.com/)
+* [Limelight Networks](http://www.limelight.com/) - As of January 2013: 8 TSDs, 55k QPs (4.3B writes/day)
 * [One King's Lane](https://www.onekingslane.com/)
 * [Schuberg Philis](http://www.schubergphilis.com/)
 * [Shopzilla](http://www.shopzilla.com/) – As of June 2012: 6k QPS.
