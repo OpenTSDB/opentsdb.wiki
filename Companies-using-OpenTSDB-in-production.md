@@ -4,6 +4,7 @@ Feel free to add your own company here.  If you can, share some stats about the 
 * [Betfair](http://www.betfair.com/)
 * [Box](https://www.box.com/)
 * [Bump](https://bu.mp/)
+* [CloudFlare](http://cloudflare.com/)
 * [eBay](http://www.ebay.com/)
 * [gutefrage](http://www.gutefrage.net/) - Since April 2011
 * [Klout](http://klout.com/)
