@@ -4,3 +4,4 @@ The main home page is at [[http://opentsdb.net/]] ("source":https://github.com/O
 * "Companies using OpenTSDB in production":https://github.com/OpenTSDB/opentsdb/wiki/Companies-using-OpenTSDB-in-production
 * "Alternative front ends":https://github.com/OpenTSDB/opentsdb/wiki/Alternative-front-ends
 * "Howto: Installation on Cloudera Virtual Machine":https://github.com/OpenTSDB/opentsdb/wiki/Installation-on-Cloudera-Virtual-Machine
+* "Google Groups: OpenTSDB":https://groups.google.com/forum/?fromgroups#!forum/opentsdb
