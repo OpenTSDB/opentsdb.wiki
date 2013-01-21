@@ -1,6 +1,4 @@
-Coming Soon!
-
-Please watch [[http://opentsdb.net/]] for the latest.
+The main home page is at [[http://opentsdb.net/]] ("source":https://github.com/OpenTSDB/opentsdb.net).  Feel free to add more contents here.
 
 ----------------
 "Howto: Installation on Cloudera Virtual Machine":https://github.com/OpenTSDB/opentsdb/wiki/Installation-on-Cloudera-Virtual-Machine
