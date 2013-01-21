@@ -1,7 +1,7 @@
 Feel free to add your own company here.  If you can, share some stats about the scale at which you run OpenTSDB.  Please keep the list sorted alphabetically.
 * [Arista Networks](http://www.aristanetworks.com/) – Since July 2012.  As of Jan 2013: 1 TSD, 100M writes/day
 * [Atlassian](http://www.atlassian.com/)
-* [Betfair](http://www.betfair.com/)
+* [Betfair](http://www.betfair.com/) - Since Feb 2012. As of Jan 2013: 2 TSD, ~350k writes/day
 * [Box](https://www.box.com/)
 * [Bump](https://bu.mp/)
 * [CloudFlare](http://cloudflare.com/)
