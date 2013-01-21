@@ -5,6 +5,7 @@ Feel free to add your own company here.  If you can, share some stats about the 
 * [Box](https://www.box.com/)
 * [Bump](https://bu.mp/)
 * [CloudFlare](http://cloudflare.com/)
+* [Clover](https://www.clover.com/)
 * [eBay](http://www.ebay.com/)
 * [gutefrage](http://www.gutefrage.net/) - Since April 2011
 * [Klout](http://klout.com/)
