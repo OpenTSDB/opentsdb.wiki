@@ -1,6 +1,15 @@
 Feel free to add your own company here.  If you can, share some stats about the scale at which you run OpenTSDB.  Please keep the list sorted alphabetically.
 * [Arista Networks](http://www.aristanetworks.com/) – Since July 2012.  As of Jan 2013: 1 TSD, 100M writes/day
+* [Atlassian](http://www.atlassian.com/)
 * [Betfair](http://www.betfair.com/)
 * [Box](https://www.box.com/)
+* [Bump](https://bu.mp/)
+* [Gutefrage](http://www.gutefrage.net/)
 * [Klout](http://klout.com/)
+* [InMobi](http://www.inmobi.com/)
+* [One King's Lane](https://www.onekingslane.com/)
+* [Schuberg Philis](http://www.schubergphilis.com/)
+* [Shopzilla](http://www.shopzilla.com/) – As of June 2012: 6k QPS.
 * [StumbleUpon](http://www.stumbleupon.com/) – Since inception.  As of Jan 2013: 5 TSDs, 18k QPS (1.5B writes/day), >500B data points stored.
+* [Tora](http://www.tora.com/)
+* [Weebly](http://www.weebly.com/)
