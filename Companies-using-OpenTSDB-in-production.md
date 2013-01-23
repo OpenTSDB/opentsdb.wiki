@@ -6,6 +6,7 @@ Feel free to add your own company here.  If you can, share some stats about the 
 * [Bump](https://bu.mp/)
 * [CloudFlare](http://cloudflare.com/)
 * [Clover](https://www.clover.com/)
+* [CSG International] (http://www.csgi.com/)
 * [dotCloud](https://www.dotcloud.com/)
 * [eBay](http://www.ebay.com/)
 * [gutefrage](http://www.gutefrage.net/) – Since April 2011
