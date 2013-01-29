@@ -17,6 +17,6 @@ Feel free to add your own company here.  If you can, share some stats about the 
 * [Schuberg Philis](http://www.schubergphilis.com/)
 * [Shopzilla](http://www.shopzilla.com/) – As of June 2012: 6k QPS.
 * [StumbleUpon](http://www.stumbleupon.com/) – Since inception.  As of Jan 2013: 5 TSDs, 18k QPS (1.5B writes/day), >500B data points stored.
-* [Tora](http://www.tora.com/) - Since July 2012: 1 TSD
+* [Tora](http://www.tora.com/) - Since July 2012: 1 TSD (100M writes/day)
 * [Tumblr](http://www.tumblr.com/) – As of Jan 2013: about 1M QPS.
 * [Weebly](http://www.weebly.com/)
