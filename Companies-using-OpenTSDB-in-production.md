@@ -20,5 +20,6 @@ Feel free to add your own company here.  If you can, share some stats about the 
 * [TORA](http://www.tora.com/) - Since July 2012: 1 TSD (100M writes/day)
 * [Tumblr](http://www.tumblr.com/) – As of Jan 2013: about 1M QPS.
 * Undisclosed government – Since April 2012, 4 TSDs, 50k QPS.
+* [UC Berkeley](http://beacon.berkeley.edu/)
 * [Urban Airship](http://urbanairship.com/)
 * [Weebly](http://www.weebly.com/)
