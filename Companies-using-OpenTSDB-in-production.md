@@ -5,6 +5,7 @@ Feel free to add your own company here.  If you can, share some stats about the 
 * [Box](https://www.box.com/) – 20 TSDs, 70k QPS (6B writes/day).
 * [Bump](https://bu.mp/)
 * [CloudFlare](http://cloudflare.com/)
+* [CloudPhysics](http://www.cloudphysics.com/)
 * [Clover](https://www.clover.com/)
 * [CSG International] (http://www.csgi.com/)
 * [dotCloud](https://www.dotcloud.com/)
