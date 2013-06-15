@@ -24,6 +24,7 @@ Feel free to add your own company here.  If you can, share some stats about the 
 * [Talk.to](http://talk.to/) - Since June 2012.
 * [TORA](http://www.tora.com/) - Since July 2012: 1 TSD (100M writes/day)
 * [Tumblr](http://www.tumblr.com/) – As of Jan 2013: about 1M QPS.
+* [Turn](http://www.turn.com/) – 30k QPS since early 2013.
 * Undisclosed government – Since April 2012, 4 TSDs, 50k QPS.
 * [UC Berkeley](http://beacon.berkeley.edu/)
 * [Urban Airship](http://urbanairship.com/)
