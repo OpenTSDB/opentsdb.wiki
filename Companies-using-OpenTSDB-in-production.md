@@ -10,6 +10,7 @@ Feel free to add your own company here.  If you can, share some stats about the 
 * [CSG International] (http://www.csgi.com/)
 * [dotCloud](https://www.dotcloud.com/)
 * [eBay](http://www.ebay.com/)
+* [EMC](http://www.emc.com/) – 20k QPS as of July 2013
 * [gutefrage](http://www.gutefrage.net/) – Since April 2011
 * [Hulu](http://www.hulu.com/)
 * [InMobi](http://www.inmobi.com/)
