@@ -19,6 +19,7 @@ Feel free to add your own company here.  If you can, share some stats about the 
 * [Limelight Networks](http://www.limelight.com/) – As of January 2013: 8 TSDs, 55k QPs (4.3B writes/day)
 * [One King's Lane](https://www.onekingslane.com/)
 * [Pinterest](http://pinterest.com/) – As of May 2013: 10 TSDs, over 60B data points stored.
+* [ServiceNow](http://www.servicenow.com)
 * [Salesforce.com](http://www.salesforce.com/)
 * [Schuberg Philis](http://www.schubergphilis.com/)
 * [Shopzilla](http://www.shopzilla.com/) – As of June 2012: 6k QPS.
