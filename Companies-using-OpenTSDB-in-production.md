@@ -34,4 +34,4 @@ Feel free to add your own company here.  If you can, share some stats about the 
 * [UC Berkeley](http://beacon.berkeley.edu/)
 * [Urban Airship](http://urbanairship.com/)
 * [Weebly](http://www.weebly.com/)
-* [Yahoo] Over 2.5M QPS 
+* [Yahoo](http://www.yahoo.com/) Over 2.5M QPS 
