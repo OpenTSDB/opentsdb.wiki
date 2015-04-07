@@ -24,6 +24,7 @@ Feel free to add your own company here.  If you can, share some stats about the 
 * [Salesforce.com](http://www.salesforce.com/)
 * [Schuberg Philis](http://www.schubergphilis.com/)
 * [Shopzilla](http://www.shopzilla.com/) – As of June 2012: 6k QPS.
+* [Stack Exchange](http://stackexchange.com/)
 * [StumbleUpon](http://www.stumbleupon.com/) – Since inception.  As of Jan 2013: 5 TSDs, 18k QPS (1.5B writes/day), >500B data points stored.
 * [Talk.to](http://talk.to/) - Since June 2012.
 * [Ticketmaster](http://www.ticketmaster.com/) - As of March 2014: ~90k QPS, 13TSDs, ~40GB/day (before HDFS replication)
