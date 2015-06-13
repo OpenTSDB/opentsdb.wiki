@@ -9,6 +9,7 @@ Feel free to add your own company here.  If you can, share some stats about the 
 * [Clover](https://www.clover.com/)
 * [CSG International] (http://www.csgi.com/)
 * [dotCloud](https://www.dotcloud.com/)
+* [EaseMob](http://www.easemob.com/) - Since Jan 2015
 * [eBay](http://www.ebay.com/)
 * [EMC](http://www.emc.com/) – 20k QPS as of July 2013
 * [gutefrage](http://www.gutefrage.net/) – Since April 2011
