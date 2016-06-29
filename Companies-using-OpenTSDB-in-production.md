@@ -37,3 +37,4 @@ Feel free to add your own company here.  If you can, share some stats about the 
 * [Urban Airship](http://urbanairship.com/)
 * [Weebly](http://www.weebly.com/)
 * [Yahoo](http://www.yahoo.com/) Over 10M writes per sec
+* [Cloudinsight](http://cloudinsight.oneapm.com)
