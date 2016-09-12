@@ -18,6 +18,7 @@ Feel free to add your own company here.  If you can, share some stats about the 
 * [Klout](http://klout.com/)
 * [Linden Lab](http://lindenlab.com/)
 * [Limelight Networks](http://www.limelight.com/) – As of January 2013: 8 TSDs, 55k QPs (4.3B writes/day)
+* [MakeMyTrip](http://www.makemytrip.com/)
 * [One King's Lane](https://www.onekingslane.com/)
 * [Pinterest](http://pinterest.com/) – As of May 2013: 10 TSDs, over 60B data points stored.
 * [Rocket Fuel Inc.](http://rocketfuel.com/) - Since June 2013. As of Sept 2014: 10 TSDs, 125k QPS, 2.8TB data (un-replicated), HBase (10 nodes), ~2500 nodes monitored  
