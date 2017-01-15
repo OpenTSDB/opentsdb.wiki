@@ -5,6 +5,7 @@ Feel free to add your own company here.  If you can, share some stats about the 
 * [Box](https://www.box.com/) – 20 TSDs, 70k QPS (6B writes/day).
 * [Bump](https://bu.mp/)
 * [CloudFlare](http://cloudflare.com/)
+* [Cloudinsight](http://cloudinsight.oneapm.com)
 * [CloudPhysics](http://www.cloudphysics.com/)
 * [Clover](https://www.clover.com/)
 * [CSG International] (http://www.csgi.com/)
@@ -38,4 +39,3 @@ Feel free to add your own company here.  If you can, share some stats about the 
 * [Urban Airship](http://urbanairship.com/)
 * [Weebly](http://www.weebly.com/)
 * [Yahoo](http://www.yahoo.com/) Over 10M writes per sec
-* [Cloudinsight](http://cloudinsight.oneapm.com)
