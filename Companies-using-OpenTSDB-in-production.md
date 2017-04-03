@@ -13,6 +13,7 @@ Feel free to add your own company here.  If you can, share some stats about the 
 * [EaseMob](http://www.easemob.com/) - Since Jan 2015
 * [eBay](http://www.ebay.com/)
 * [EMC](http://www.emc.com/) – 20k QPS as of July 2013
+* [Greta.io](https://greta.io/)
 * [gutefrage](http://www.gutefrage.net/) – Since April 2011
 * [Hulu](http://www.hulu.com/)
 * [InMobi](http://www.inmobi.com/)
