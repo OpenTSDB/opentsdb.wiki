@@ -4,7 +4,7 @@ Feel free to add your own company here.  If you can, share some stats about the 
 * [Betfair](http://www.betfair.com/) – Since Feb 2012. As of Oct 2013: 2 TSD, ~1.7B writes/day
 * [Box](https://www.box.com/) – 20 TSDs, 70k QPS (6B writes/day).
 * [Bump](https://bu.mp/)
-* [CloudFlare](http://cloudflare.com/)
+* [Cloudflare](http://cloudflare.com/)
 * [Cloudinsight](http://cloudinsight.oneapm.com)
 * [CloudPhysics](http://www.cloudphysics.com/)
 * [Clover](https://www.clover.com/)
