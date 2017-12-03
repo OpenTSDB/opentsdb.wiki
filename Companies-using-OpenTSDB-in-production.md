@@ -2,7 +2,7 @@ Feel free to add your own company here.  If you can, share some stats about the 
 * [Arista Networks](http://www.aristanetworks.com/) – Since July 2012.  As of Sep 2013: 1 TSD, 500M writes/day
 * [Atlassian](http://www.atlassian.com/)
 * [Betfair](http://www.betfair.com/) – Since Feb 2012. As of Oct 2013: 2 TSD, ~1.7B writes/day
-* [Box](https://www.box.com/) – 20 TSDs, 70k QPS (6B writes/day).
+* [Box](https://www.box.com/) – 20 TSDs, 70k QPS (up to 10M writes/second). 
 * [Bump](https://bu.mp/)
 * [Cloudflare](http://cloudflare.com/)
 * [Cloudinsight](http://cloudinsight.oneapm.com)
