@@ -34,7 +34,7 @@ Feel free to add your own company here.  If you can, share some stats about the 
 * [Ticketmaster](http://www.ticketmaster.com/) - As of March 2014: ~90k QPS, 13TSDs, ~40GB/day (before HDFS replication)
 * [TORA](http://www.tora.com/) - Since July 2012: 1 TSD (100M writes/day)
 * [Tumblr](http://www.tumblr.com/) – As of Jan 2013: about 1M QPS.
-* [Turn](http://www.turn.com/) – 30k QPS since early 2013.
+* [Turn](http://www.turn.com/) – 30k QPS since early 2013, approaching 4.5 million writes per second (Dec 2017)
 * Undisclosed government – Since April 2012, 4 TSDs, 50k QPS.
 * [UC Berkeley](http://beacon.berkeley.edu/)
 * [Urban Airship](http://urbanairship.com/)
