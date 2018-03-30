@@ -1,4 +1,5 @@
 Feel free to add your own company here.  If you can, share some stats about the scale at which you run OpenTSDB.  Please keep the list sorted alphabetically.
+* [Aira](https://aira.io) - Since 2016 - As of Mar 2018, 1 TSD, 11M writes/day, >1B stored
 * [Arista Networks](http://www.aristanetworks.com/) – Since July 2012.  As of Sep 2013: 1 TSD, 500M writes/day
 * [Atlassian](http://www.atlassian.com/)
 * [Betfair](http://www.betfair.com/) – Since Feb 2012. As of Oct 2013: 2 TSD, ~1.7B writes/day
