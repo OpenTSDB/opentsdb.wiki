@@ -40,5 +40,6 @@ Feel free to add your own company here.  If you can, share some stats about the 
 * Undisclosed government – Since April 2012, 4 TSDs, 50k QPS.
 * [UC Berkeley](http://beacon.berkeley.edu/)
 * [Urban Airship](http://urbanairship.com/)
+* [Verizon](http://verizon.com/)
 * [Weebly](http://www.weebly.com/)
-* [Yahoo](http://www.yahoo.com/) Over 10M writes per sec
+* [Yahoo](http://www.yahoo.com/) Over 14M writes per sec
