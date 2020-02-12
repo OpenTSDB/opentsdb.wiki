@@ -43,4 +43,4 @@ Feel free to add your own company here.  If you can, share some stats about the 
 * [Verizon](http://verizon.com/)
 * [Weebly](http://www.weebly.com/)
 * [Yahoo](http://www.yahoo.com/) Over 14M writes per sec
-* [Korea Electronics Technology Institute](http://www.keti.re.kr/)
+* [Korea Electronics Technology Institute(KETI)](http://www.keti.re.kr/)
