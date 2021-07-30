@@ -42,5 +42,5 @@ Feel free to add your own company here.  If you can, share some stats about the 
 * [Urban Airship](http://urbanairship.com/)
 * [Verizon](http://verizon.com/)
 * [Weebly](http://www.weebly.com/)
-* [Yahoo](http://www.yahoo.com/) Over 14M writes per sec
+* [Yahoo](http://www.yahoo.com/) Over 22M writes per sec
 * [Korea Electronics Technology Institute(KETI)](http://www.keti.re.kr/)
