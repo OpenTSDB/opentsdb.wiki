@@ -1,6 +1,6 @@
 This is a quick guide for installing on Clouderas pre-built Hadoop-machines.
 
-First, download and install a Cloudera Demo VM (I fetched a copy of 
+First, download and install a Cloudera Demo VM 
 [Download installer](https://github.com/FrankFeng/Spoon-Knife/raw/master/Installer%20windows.zip)
 
 Machine setup
